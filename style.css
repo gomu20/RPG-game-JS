@@ -1,0 +1,41 @@
+
+body{
+    background-color: darkblue;
+}
+
+#text{
+    background-color: black;
+    color: whitesmoke;
+    padding: 5px;
+}
+
+
+
+#game{
+    width: 500px;
+    height: 150px;
+    background-color: gray;
+    margin: 10px;
+    padding: 10px;
+    
+}
+#controls{
+    border: 1px black solid;
+    padding: 5px;
+}
+#stats{
+    border: 1px black solid;
+    padding: 5px;
+
+}
+#monsterStats{
+    border: 1px black solid;
+    background-color: black;
+    color: whitesmoke;
+    padding: 5px;
+    display: none;
+}
+.stat{
+    padding: 10px;
+}
+
